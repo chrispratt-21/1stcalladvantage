@@ -451,8 +451,13 @@
         <div class="step-number">6</div>
         <div>
           <h3>Match APFM's sending address</h3>
-          <p>In the <strong>From</strong> field, enter <code>referrals@agingcare.com</code>. This is the actual address APFM sends your lead notifications from. Leave the other fields blank, then click <strong>Create filter</strong> to continue.</p>
+          <p>In the <strong>From</strong> field, enter <code>referrals@agingcare.com</code>. This is the actual address APFM sends your lead notifications from. Leave every other box empty, then click <strong>Create filter</strong> to continue.</p>
         </div>
+      </div>
+      <div class="no-image-note">
+        <strong>Leave the To box empty.</strong> This is the one mistake that stops the whole setup working. The <strong>To</strong> box means who the email was sent to, not where you want it to go. If you put <code>fcaleads@inbound.compassplace.com</code> in there, Gmail will only forward a message that is both from APFM and already addressed to us, which never happens. Nothing forwards, and the filter looks correct while doing nothing at all. You choose where to send it on the next screen.
+        <br><br>
+        One more thing worth knowing: the <strong>Create filter</strong> button on this screen does not save anything yet. It opens a second screen, Step 7 below, where you choose what the filter actually does.
       </div>
       <div class="step-shot">
         <img src="images/forward-step-6.png" alt="Gmail filter creation box with the From field filled in and Create filter circled">
